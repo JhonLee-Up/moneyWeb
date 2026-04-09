@@ -11,7 +11,7 @@ export function HeroSection({
   locale: Locale;
 }) {
   return (
-    <section className="grid gap-10 rounded-[2rem] border border-border/80 bg-white/90 p-8 shadow-sm lg:grid-cols-[1.2fr_0.8fr] lg:p-12">
+    <section className="grid gap-10 rounded-[2rem] border border-border/80 bg-primary-surface p-8 shadow-sm lg:grid-cols-[1.2fr_0.8fr] lg:p-12">
       <div className="space-y-6">
         <span className="inline-flex rounded-full bg-secondary px-4 py-2 text-sm font-medium text-secondary-foreground">
           {dictionary.home.badge}
@@ -29,7 +29,7 @@ export function HeroSection({
           </Button>
         </div>
       </div>
-      <div className="rounded-[1.5rem] bg-[linear-gradient(180deg,#0f3e88_0%,#194e9f_55%,#d9894a_100%)] p-6 text-primary-foreground">
+      <div className="rounded-[1.5rem] bg-brand-hero p-6 text-primary-foreground">
         <div className="rounded-[1.25rem] bg-white/10 p-5 backdrop-blur">
           <p className="text-sm uppercase tracking-[0.2em] text-white/80">{dictionary.home.structureTitle}</p>
           <ul className="mt-5 space-y-3 text-sm">

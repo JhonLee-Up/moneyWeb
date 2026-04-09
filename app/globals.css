@@ -4,25 +4,36 @@
 
 @layer base {
   :root {
-    --background: 40 33% 98%;
-    --foreground: 218 34% 14%;
+    --background: 210 22% 96%;
+    --foreground: 215 100% 11%;
     --card: 0 0% 100%;
-    --card-foreground: 218 34% 14%;
+    --card-foreground: 215 100% 11%;
     --popover: 0 0% 100%;
-    --popover-foreground: 218 34% 14%;
-    --primary: 214 82% 29%;
+    --popover-foreground: 215 100% 11%;
+    --primary: 223 91% 62%;
     --primary-foreground: 210 40% 98%;
-    --secondary: 38 57% 92%;
-    --secondary-foreground: 218 34% 14%;
-    --muted: 39 38% 94%;
-    --muted-foreground: 217 16% 42%;
-    --accent: 26 78% 60%;
+    --secondary: 218 100% 62%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 0 0% 97%;
+    --muted-foreground: 0 0% 59%;
+    --accent: 218 100% 62%;
     --accent-foreground: 210 40% 98%;
-    --destructive: 0 84% 60%;
+    --destructive: 355 95% 47%;
     --destructive-foreground: 210 40% 98%;
-    --border: 39 20% 87%;
-    --input: 39 20% 87%;
-    --ring: 214 82% 29%;
+    --border: 215 12% 80%;
+    --input: 215 12% 80%;
+    --ring: 223 91% 62%;
+    --success: 159 68% 46%;
+    --success-foreground: 210 40% 98%;
+    --warning: 32 100% 50%;
+    --warning-foreground: 210 40% 98%;
+    --surface-variant: 0 0% 97%;
+    --line: 215 12% 80%;
+    --disabled: 0 0% 88%;
+    --splash: 221 77% 55%;
+    --gradient-primary-start: 209 100% 94%;
+    --gradient-primary-end: 0 0% 100%;
+    --tab-indicator: 243 72% 68%;
     --radius: 0.85rem;
     --safe-top: env(safe-area-inset-top, 0px);
     --safe-right: env(safe-area-inset-right, 0px);
@@ -46,6 +57,37 @@
 }
 
 @layer utilities {
+  .bg-app-shell {
+    background-color: hsl(var(--background));
+  }
+
+  .bg-marketing-shell {
+    background-image:
+      radial-gradient(circle at top, rgba(71, 118, 246, 0.12), transparent 32%),
+      linear-gradient(
+        180deg,
+        hsl(var(--gradient-primary-end)) 0%,
+        hsl(var(--gradient-primary-start)) 100%
+      );
+  }
+
+  .bg-primary-surface {
+    background-image: linear-gradient(
+      180deg,
+      hsl(var(--gradient-primary-start)) 0%,
+      hsl(var(--gradient-primary-end)) 100%
+    );
+  }
+
+  .bg-brand-hero {
+    background-image: linear-gradient(
+      180deg,
+      hsl(var(--primary)) 0%,
+      hsl(var(--secondary)) 55%,
+      hsl(var(--warning)) 100%
+    );
+  }
+
   .pb-safe {
     padding-bottom: calc(1rem + var(--safe-bottom));
   }

@@ -20,7 +20,7 @@ export default async function MarketingLayout({
   const dictionary = getDictionary(locale);
 
   return (
-    <div className="min-h-screen bg-[radial-gradient(circle_at_top,rgba(227,194,126,0.18),transparent_30%),linear-gradient(180deg,#fffdf8_0%,#f6f1e8_100%)]">
+    <div className="min-h-screen bg-marketing-shell">
       <MarketingHeader dictionary={dictionary} locale={locale} />
       <main>{children}</main>
       <MarketingFooter dictionary={dictionary} locale={locale} />
