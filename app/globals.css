@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 218 34% 14%;
+    --card: 0 0% 100%;
+    --card-foreground: 218 34% 14%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 218 34% 14%;
+    --primary: 214 82% 29%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 38 57% 92%;
+    --secondary-foreground: 218 34% 14%;
+    --muted: 39 38% 94%;
+    --muted-foreground: 217 16% 42%;
+    --accent: 26 78% 60%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 39 20% 87%;
+    --input: 39 20% 87%;
+    --ring: 214 82% 29%;
+    --radius: 0.85rem;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-right: env(safe-area-inset-right, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+    --safe-left: env(safe-area-inset-left, 0px);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  html,
+  body {
+    min-height: 100dvh;
+  }
+}
+
+@layer utilities {
+  .pb-safe {
+    padding-bottom: calc(1rem + var(--safe-bottom));
+  }
+
+  .pt-safe {
+    padding-top: calc(1rem + var(--safe-top));
+  }
+
+  .px-safe {
+    padding-left: calc(1rem + var(--safe-left));
+    padding-right: calc(1rem + var(--safe-right));
+  }
+}
